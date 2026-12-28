@@ -1,0 +1,28 @@
+{
+  "source": {
+    "title": "1910 미국 인구조사 보고서 (1913년 발행), Table 1",
+    "page": "PDF 2쪽, 인쇄 22쪽",
+    "url": "https://www2.census.gov/library/publications/decennial/1910/volume-1/volume-1-p3.pdf",
+    "license": "미국 연방정부 발행 퍼블릭 도메인"
+  },
+  "input_file": "input/census-table.png",
+  "models": [
+    "PP-OCRv6_medium_det",
+    "PP-OCRv6_medium_rec"
+  ],
+  "packages": {
+    "paddlepaddle": "3.3.1",
+    "paddleocr": "3.8.0",
+    "paddlex": "3.8.0"
+  },
+  "python": "3.12.16",
+  "run_location": "내 컴퓨터 (Windows, CPU)",
+  "settings": {
+    "lang": "en",
+    "device": "cpu",
+    "enable_mkldnn": false,
+    "use_doc_orientation_classify": false,
+    "use_doc_unwarping": false,
+    "use_textline_orientation": false
+  }
+}
